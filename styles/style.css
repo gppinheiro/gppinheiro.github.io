@@ -5,7 +5,6 @@
 @import './header.css';
 @import './intro.css';
 @import './now.css';
-@import './toast.css';
 @import './../custom-elements/modules.css';
 
 body {

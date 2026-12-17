@@ -1,14 +1,11 @@
 import './a/a.js';
 import './button/button.js';
-import './chat-bubble/chat-bubble.js';
-import './chat-popup/chat-popup.js';
 import './experience/experience.js'
 import './icon/icon.js'
 import './input/input.js';
 import './logo/logo.js';
 import './project/project.js';
 import './project-popup/project-popup.js';
-import './contact-popup/contact-popup.js';
 import './nmbrs-popup/nmbrs-popup.js';
 import './ivc-popup/ivc-popup.js';
 import './typography/typography.js';

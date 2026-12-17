@@ -6,7 +6,7 @@
     "build": "rollup -c"
   },
   "devDependencies": {
-    "@rollup/plugin-terser": "^0.4.4",
-    "rollup": "^4.34.8"
+    "@rollup/plugin-terser": "^1.1.0",
+    "rollup": "^4.71.1"
   }
 }

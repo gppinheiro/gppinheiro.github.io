@@ -1,21 +1,10 @@
 import closeMenu from "./js/close-menu.js";
-import sendMessage from "./js/send-message.js";
 import goTo from "./js/go-to.js";
 import "./js/media-queries.js";
 import "./custom-elements/modules.js";
 
-window.sendMessage = sendMessage;
 window.goTo = goTo;
 window.closeMenu = closeMenu;
-
-window.openContactPopup = () => {
-    const popup = document.querySelector('custom-contact-popup');
-    if (popup && typeof popup.show === 'function') {
-        popup.show();
-    } else {
-        console.error('Contact popup not found or not ready');
-    }
-};
 
 const openTimelinePopup = (tagName) => {
     const popup = document.querySelector(tagName);
@@ -28,22 +17,6 @@ const openTimelinePopup = (tagName) => {
 
 window.openNmbrsPopup = () => openTimelinePopup('custom-nmbrs-popup');
 window.openIvcPopup = () => openTimelinePopup('custom-ivc-popup');
-
-window.openChatPopup = () => {
-    const popup = document.querySelector('custom-chat-popup');
-    if (popup && typeof popup.show === 'function') {
-        popup.show();
-    } else {
-        console.error('Chat popup not found or not ready');
-    }
-};
-
-window.closeChatPopup = () => {
-    const popup = document.querySelector('custom-chat-popup');
-    if (popup && typeof popup.hide === 'function') {
-        popup.hide();
-    }
-};
 
 function updateFooterReveal() {
     const footer = document.querySelector('footer');
