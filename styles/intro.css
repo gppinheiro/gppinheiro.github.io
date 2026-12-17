@@ -58,6 +58,7 @@
 
     #intro img {
         order: 1;
+        max-height: 300px;
     }
 
     #intro #intro-content {

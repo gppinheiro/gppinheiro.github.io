@@ -22,4 +22,6 @@ main {
 
 section {
   padding: 4% 10%;
+  /* Keep section titles clear of the fixed header when jumping to an anchor. */
+  scroll-margin-top: 100px;
 }
