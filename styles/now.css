@@ -4,13 +4,6 @@
     font: inherit;
 }
 
-#now .now-updated {
-    display: block;
-    text-align: center;
-    margin-top: -24px;
-    color: var(--text-tertiary, var(--text-secondary));
-}
-
 #now .now-list {
     list-style: none;
     counter-reset: now;
