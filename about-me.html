@@ -4,8 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guilherme Pinheiro</title>
+    <meta name="description"
+        content="Guilherme Pinheiro's path from engineer to founder: experience at Nmbrs, IVC Evidensia, LTPlabs and Axtral, case studies from Post2Pod and Wattra, and education.">
+    <title>Guilherme Pinheiro — Past Experience</title>
     <link rel="icon" href="./assets/icons/guilherme.ico">
+    <link rel="canonical" href="https://guilhermepinheiro.me/about-me.html">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://guilhermepinheiro.me/about-me.html">
+    <meta property="og:title" content="Guilherme Pinheiro — Past Experience">
+    <meta property="og:description" content="From engineer to founder: experience, case studies and lessons learned.">
+    <meta property="og:image" content="https://guilhermepinheiro.me/assets/guilherme.jpeg">
+    <meta name="twitter:card" content="summary">
 
     <link rel="stylesheet" href="./styles/style.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
@@ -19,11 +29,11 @@
         <header>
             <custom-logo mode="light" onclick="goTo('./index.html', false)"></custom-logo>
             <div id="menu">
-                <custom-a href="./index.html" type="text">Home</custom-a>
+                <custom-a href="./index.html" type="text">Now</custom-a>
                 <custom-a href="#experience" type="text">Experience</custom-a>
                 <custom-a href="#case-studies" type="text">Case Studies</custom-a>
+                <custom-a href="#toolbox" type="text">How I Build</custom-a>
                 <custom-a href="#education" type="text">Education</custom-a>
-                <custom-a href="#contact-me" type="text">Contact Me</custom-a>
             </div>
             <div id="right-menu">
 
@@ -33,24 +43,24 @@
                 <custom-icon size="xl">menu</custom-icon>
             </div>
             <div id="burger-menu-content">
-                <custom-a href="./index.html" type="text">Home</custom-a>
+                <custom-a href="./index.html" type="text">Now</custom-a>
                 <custom-a href="#experience" type="text" onclick="closeMenu()">Experience</custom-a>
                 <custom-a href="#case-studies" type="text" onclick="closeMenu()">Case Studies</custom-a>
+                <custom-a href="#toolbox" type="text" onclick="closeMenu()">How I Build</custom-a>
                 <custom-a href="#education" type="text" onclick="closeMenu()">Education</custom-a>
-                <custom-a href="#contact-me" type="text" onclick="closeMenu()">Contact Me</custom-a>
 
             </div>
         </header>
 
         <section id="about-me">
             <div id="about-me-image">
-                <img src="./assets/guilherme.jpeg" alt="guilherme-picture">
+                <img src="./assets/guilherme_presenting.jpg" alt="Guilherme Pinheiro presenting Wattra">
             </div>
             <div id="about-me-text">
-                <div id="about-me-title">
-                    <custom-typography type="title">About </custom-typography>
-                    <custom-typography type="title" weight="extra-bold">Me</custom-typography>
-                </div>
+                <h1 id="about-me-title">
+                    <custom-typography type="title">How I </custom-typography>
+                    <custom-typography type="title" weight="extra-bold">Got Here</custom-typography>
+                </h1>
                 <custom-typography mode="light" type="p">I combine the precision of an engineer with the strategic view
                     of a founder. After years of building scalable systems, I realized I wanted to build ventures, not
                     just code.</custom-typography>
@@ -58,8 +68,9 @@
                     iterate, and optimize. I have an Executive Master in Business Innovation, but my real education
                     happens now, prototyping ideas, talking to users, and learning why some products stick while others
                     fail.</custom-typography>
-                <custom-typography type="p">I am navigating the journey from code to company, looking for the next
-                    problem worth solving. For me, technology is the tool, but sustainable impact is the goal. When I’m
+                <custom-typography type="p">This page covers the road so far, and
+                    <custom-a href="./index.html" type="text" style="font-weight: 600;">what I'm doing now</custom-a>
+                    lives on the homepage. For me, technology is the tool, but sustainable impact is the goal. When I’m
                     not coding or analyzing markets, I’m immersed in sports or reading, fueling the curiosity that
                     drives my work.</custom-typography>
             </div>
@@ -68,8 +79,39 @@
 
         <section id="experience" class="cards">
             <custom-typography type="title" weight="extra-bold">Experience</custom-typography>
-            <custom-experience mode="light" logoUrl="https://applogo.connect.visma.com/v1.0/vismanmbrs"
-                title="Full Stack Software Engineer at Nmbrs" date="Aug. 2022 - Nov. 2025">
+            <custom-experience mode="light" logoUrl="./assets/icons/ivc.svg"
+                title="Full Stack Software Engineer at IVC Evidensia" date="Nov. 2025 - Jan. 2027">
+                <div class="experience-content">
+                    <custom-typography type="label">
+                        Built the prescriptions platform for a veterinary Practice Management System used by clinics in
+                        Canada and France, from market discovery and RFCs to an event-driven Prescription Service on
+                        AWS (.NET, Lambda, DynamoDB, EventBridge) that writes back into the legacy system.
+                    </custom-typography>
+                    <custom-typography type="label" weight="bold">
+                        Key Results:
+                    </custom-typography>
+                    <custom-typography type="label">
+                        Halved the PMS Proxy's annual costs (~205 cloud resources removed); moved Lambdas to Native
+                        AOT (22% faster cold starts, 50% less memory) and added it to the company's shared CDK library;
+                        built a self-hosted build cache that made PROD deploys 40% faster; shipped a backend
+                        feature-toggles platform on AWS AppConfig; moved Datadog monitoring into Terraform.
+                    </custom-typography>
+                </div>
+                <div class="timeline-button-container">
+                    <custom-button size="m" text="View Full Timeline" onclick="openIvcPopup()"></custom-button>
+                </div>
+            </custom-experience>
+            <custom-experience mode="light" logoUrl="./assets/icons/axtral.png"
+                title="Business Advisor at Axtral" date="Nov. 2025 - Apr. 2026">
+                <div class="experience-content">
+                    <custom-typography type="label">
+                        Advised a new quantitative fund management platform during its early stage, delivering the
+                        foundational business and growth roadmap for the executive team.
+                    </custom-typography>
+                </div>
+            </custom-experience>
+            <custom-experience mode="light" logoUrl="./assets/icons/nmbrs.png"
+                title="Full Stack Software Engineer at Nmbrs" date="Jul. 2021 - Nov. 2025">
                 <div class="experience-content">
                     <custom-typography type="label">
                         Led transformational technical initiatives and cross-functional teams at an HR/Payroll SaaS
@@ -108,35 +150,12 @@
                 </div>
             </custom-experience>
             <custom-experience mode="light" logoUrl="./assets/icons/ltplabs.svg"
-                title="Junior Businees Analyst at LTPlabs" date="Feb. 2022 - Jul. 2022">
+                title="Junior Business Analyst at LTPlabs" date="Feb. 2022 - Jul. 2022">
                 <div class="experience-content">
                     <custom-typography type="label">
-                        Built two advanced optimization models using Python, SQL, and CPLEX for dynamic pricing/mileage
-                        and fleet planning, and vehicle repositioning - delivering tangible cost savings for logistics
-                        operations. To operationalize these complex algorithms, I translated them into user-friendly VBA
-                        Excel interfaces enabling non-technical stakeholders to perform real-time data analysis and make
-                        data-driven decisions. Furthermore, I partnered with clients daily to gather requirements,
-                        analyze operational datasets, and surface actionable insights that enhanced strategic
-                        decision-making and reduced operational costs. This collaborative approach ensured project
-                        objectives aligned with business goals while demonstrating the practical value of analytical
-                        solutions.
-                    </custom-typography>
-                </div>
-            </custom-experience>
-            <custom-experience mode="light" logoUrl="https://applogo.connect.visma.com/v1.0/vismanmbrs"
-                title="Software Tester Engineer at Nmbrs" date="Jul. 2021 - Feb. 2022">
-                <div class="experience-content">
-                    <custom-typography type="label">
-                        Designed a WebApp showcasing expertise in REST API and OAuth 2.0 to facilitate seamless external
-                        system integrations. Simultaneously, I created automated testing frameworks using Selenium and
-                        SpecFlow in .NET to enhance system reliability and functionality across critical workflows.
-                        Furthermore, I conducted comprehensive API and performance tests using Postman and k6,
-                        optimizing
-                        and ensuring the accuracy and efficiency of NMBRS's REST API. This hands-on QA experience
-                        provided
-                        foundational knowledge in testing methodologies and quality assurance practices that later
-                        informed
-                        my full-stack development work.
+                        Master's thesis, "Analytical Revenue Management in a Car Rental Company" (Grade 19/20):
+                        built a dynamic revenue management system for a real LTPlabs client, optimizing station
+                        capacity and booking evolution with Python, SQL and CPLEX.
                     </custom-typography>
                 </div>
             </custom-experience>
@@ -145,12 +164,12 @@
         <section id="case-studies" class="cards-projects">
             <custom-typography type="title" weight="extra-bold">Case Studies</custom-typography>
 
-            <custom-project id="project-04" imageUrl="./assets/projects/project_04.jpg" title="Wattra" status="done">
+            <custom-project id="project-04" imageUrl="./assets/projects/wattra_pitch.jpg" title="Wattra" status="pilot">
                 Wattra accelerates the transition to low-carbon digital infrastructure by turning energy from a cost
                 into an intelligent asset.
             </custom-project>
 
-            <custom-project id="project-03" imageUrl="./assets/projects/project_03.png" title="Post2Pod" status="done">
+            <custom-project id="project-03" imageUrl="./assets/projects/project_03.png" title="Post2Pod" status="closed">
                 Learn by listening, leave the reading for us.
             </custom-project>
             <custom-project-popup id="popup-project-03" projectName="Post2Pod">
@@ -251,7 +270,7 @@
             </custom-project-popup>
 
             <custom-project id="project-02" imageUrl="./assets/projects/project_02.png" title="Stock Analysis Algorithm"
-                status="done">
+                status="replaced">
                 Algorithm that is segmented into 4 parts: Stock Analysis System, Recommendation Engine, Economic Factors
                 Monitor and Identity Service.
             </custom-project>
@@ -382,11 +401,106 @@
             </custom-project-popup>
         </section>
 
+        <section id="toolbox" class="cards">
+            <custom-typography type="title" weight="extra-bold">How I Build</custom-typography>
+
+            <div class="toolbox-groups">
+                <div class="toolbox-category">
+                    <custom-typography type="h3" weight="semi-bold">Build products</custom-typography>
+                    <div class="toolbox-grid">
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/python.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Python</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/react.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">React + TypeScript</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/golang.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Go</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/dotnet.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">.NET</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/postgresql.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">PostgreSQL</custom-typography>
+                        </div>
+                    </div>
+                </div>
+                <div class="toolbox-category">
+                    <custom-typography type="h3" weight="semi-bold">AI &amp; infrastructure</custom-typography>
+                    <div class="toolbox-grid">
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/claude.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Claude</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/gemini.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Gemini</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/google_cloud.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Google Cloud</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/azure.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Azure</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/aws.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">AWS</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/terraform.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Terraform</custom-typography>
+                        </div>
+                    </div>
+                </div>
+                <div class="toolbox-category">
+                    <custom-typography type="h3" weight="semi-bold">Ship &amp; operate</custom-typography>
+                    <div class="toolbox-grid">
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/github.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">GitHub</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/docker.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Docker</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/datadog.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Datadog</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/agile.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Agile</custom-typography>
+                        </div>
+                    </div>
+                </div>
+                <div class="toolbox-category">
+                    <custom-typography type="h3" weight="semi-bold">Run the company</custom-typography>
+                    <div class="toolbox-grid">
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/notion.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Notion</custom-typography>
+                        </div>
+                        <div class="toolbox-item">
+                            <custom-icon size="xl" img="./assets/icons/obsidian.svg"></custom-icon>
+                            <custom-typography type="label" weight="medium">Obsidian</custom-typography>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="education" class="cards">
             <custom-typography type="title" weight="extra-bold">Education</custom-typography>
 
             <custom-experience mode="light"
-                logoUrl="https://www.pbs.up.pt/wp-content/uploads/2024/08/main_nav_logo_mobile-1.svg"
+                logoUrl="./assets/icons/pbs.svg"
                 title="Executive Master in Business Innovation at PBS" date="Jan. 2025 - Nov. 2025">
                 <div class="experience-content">
                     <custom-typography type="label">
@@ -410,108 +524,18 @@
                         Systems Engineering.
                     </custom-typography>
                     <custom-typography type="label">
-                        Master's thesis titled "Analytical Revenue Management in a Car Rental Company" (Grade 19/20)
-                        implemented a dynamic revenue management system optimizing station capacity and booking
-                        evolution for LTPLabs—a real client demonstrating the practical application of optimization
-                        algorithms in business operations.
+                        Master's thesis with LTPlabs (Grade 19/20).
                     </custom-typography>
                 </div>
             </custom-experience>
         </section>
 
-        <section id="toolbox" class="cards">
-            <custom-typography type="title" weight="extra-bold">My Toolbox</custom-typography>
-
-            <div class="toolbox-grid">
-                <!-- Languages -->
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/python.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Python</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/javascript.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">JavaScript</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/dotnet.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">.NET</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/html.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">HTML5</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/css.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">CSS3</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/sql.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">SQL</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/typescript.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">TypeScript</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/mermaid.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Mermaid</custom-typography>
-                </div>
-
-                <!-- Frontend -->
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/react.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">React</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/vite.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Vite</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/figma.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Figma</custom-typography>
-                </div>
-
-                <!-- Backend/Cloud -->
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/google_cloud.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Cloud</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/ai.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">AI / ML</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/git.png"></custom-icon>
-                    <custom-typography type="label" weight="medium">Git</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/github.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">GitHub</custom-typography>
-                </div>
-
-                <!-- Business -->
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/notion.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Notion</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/jira.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Jira</custom-typography>
-                </div>
-                <div class="toolbox-item">
-                    <custom-icon size="xl" img="./assets/icons/scrum.svg"></custom-icon>
-                    <custom-typography type="label" weight="medium">Scrum</custom-typography>
-                </div>
-            </div>
-        </section>
 
         <section id="contact-me">
             <div id="contact-content">
-                <custom-typography type="title" weight="extra-bold">Have a project in
-                    mind?</custom-typography>
-                <custom-typography type="h2">Let's build something
-                    real
-                    together.</custom-typography>
+                <custom-typography type="title" weight="extra-bold">Want to build with me?</custom-typography>
+                <custom-typography type="h2">Investors, partners and early customers: I'd love to hear from
+                    you.</custom-typography>
                 <div id="contact-actions">
                     <custom-button size="l" text="Get In Touch" onclick="openContactPopup()"></custom-button>
                 </div>
@@ -521,6 +545,7 @@
 
     <custom-contact-popup></custom-contact-popup>
     <custom-nmbrs-popup></custom-nmbrs-popup>
+    <custom-ivc-popup></custom-ivc-popup>
     <!-- <custom-chat-bubble></custom-chat-bubble>
     <custom-chat-popup></custom-chat-popup> -->
 
@@ -532,19 +557,19 @@
             <div class="footer-right">
                 <div class="footer-column">
                     <custom-typography type="h4">Navigation</custom-typography>
-                    <custom-a href="./about-me.html">
+                    <custom-a href="./index.html#now">
                         <custom-typography type="h4">
-                            About Me
+                            Now
                         </custom-typography>
                     </custom-a>
-                    <custom-a href="./index.html#ventures">
+                    <custom-a href="./index.html#companies">
                         <custom-typography type="h4">
-                            Ventures
+                            Companies
                         </custom-typography>
                     </custom-a>
                     <custom-a href="#experience">
                         <custom-typography type="h4">
-                            Experience
+                            Past Experience
                         </custom-typography>
                     </custom-a>
                     <custom-a href="#case-studies">
@@ -567,8 +592,7 @@
                     <custom-typography type="h4">Social</custom-typography>
                     <div class="footer-column-icons">
                         <div class="footer-column-icons">
-                            <custom-icon size="m" img="./assets/icons/google.svg"
-                                onclick="goTo('mailto:pinheiropgui@gmail.com', false)"></custom-icon>
+                            <custom-icon size="m" onclick="goTo('mailto:pinheiropgui@gmail.com', false)">mail</custom-icon>
                             <custom-icon size="m" img="./assets/icons/linkedin.svg"
                                 onclick="goTo('https://www.linkedin.com/in/gppinheiro/')"></custom-icon>
                             <custom-icon size="m" img="./assets/icons/github.svg"
@@ -579,7 +603,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <custom-typography type="label">© 2024, Guilherme Pinheiro. All rights
+            <custom-typography type="label">© 2026, Guilherme Pinheiro. All rights
                 reserved.</custom-typography>
         </div>
     </footer>

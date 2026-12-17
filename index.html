@@ -4,10 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guilherme's personal website to showcase his projects and experiences.">
+    <meta name="description"
+        content="Guilherme Pinheiro is a founder and engineer based in Portugal, building O2L (Object2Life) and Zeropact. This is what he is focused on now.">
 
-    <title>Guilherme Pinheiro's Portfolio</title>
+    <title>Guilherme Pinheiro — Founder · Now</title>
     <link rel="icon" href="./assets/icons/guilherme.ico">
+    <link rel="canonical" href="https://guilhermepinheiro.me/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://guilhermepinheiro.me/">
+    <meta property="og:title" content="Guilherme Pinheiro — Founder">
+    <meta property="og:description"
+        content="Building O2L (Object2Life) and Zeropact from Portugal. What I'm focused on now.">
+    <meta property="og:image" content="https://guilhermepinheiro.me/assets/guilherme.jpeg">
+    <meta name="twitter:card" content="summary">
 
     <link rel="stylesheet" href="./styles/style.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
@@ -20,8 +30,9 @@
         <header>
             <custom-logo mode="light" onclick="goTo('', false)"></custom-logo>
             <div id="menu">
-                <custom-a href="./about-me.html" type="text">About Me</custom-a>
-                <custom-a href="#ventures" type="text">Ventures</custom-a>
+                <custom-a href="#now" type="text">Now</custom-a>
+                <custom-a href="#companies" type="text">Companies</custom-a>
+                <custom-a href="./about-me.html" type="text">Past Experience</custom-a>
                 <custom-a href="#contact-me" type="text">Contact Me</custom-a>
             </div>
             <div id="right-menu">
@@ -32,8 +43,9 @@
                 <custom-icon size="xl">menu</custom-icon>
             </div>
             <div id="burger-menu-content">
-                <custom-a href="./about-me.html" type="text">About Me</custom-a>
-                <custom-a href="#ventures" type="text" onclick="closeMenu()">Ventures</custom-a>
+                <custom-a href="#now" type="text" onclick="closeMenu()">Now</custom-a>
+                <custom-a href="#companies" type="text" onclick="closeMenu()">Companies</custom-a>
+                <custom-a href="./about-me.html" type="text">Past Experience</custom-a>
                 <custom-a href="#contact-me" type="text" onclick="closeMenu()">Contact Me</custom-a>
 
             </div>
@@ -41,26 +53,26 @@
 
         <section id="intro">
             <div id="intro-content">
-                <div id="intro-titles">
+                <h1 id="intro-titles">
                     <div id="intro-name">
                         <custom-typography type="title">Hello I'm </custom-typography>
                         <custom-typography type="title" weight="extra-bold">Guilherme Pinheiro.</custom-typography>
                     </div>
                     <div id="intro-job">
-                        <custom-typography type="title" weight="extra-bold">Product Engineer &
-                            Founder.</custom-typography>
+                        <custom-typography type="title" weight="extra-bold">Founder building AI
+                            products.</custom-typography>
                     </div>
                     <div id="intro-country">
                         <custom-typography type="title">Based In </custom-typography>
                         <custom-typography type="title" weight="extra-bold">Portugal.</custom-typography>
                     </div>
-                </div>
-                <custom-typography type="p">Building. Learning. Iterating. I'm navigating the journey from code to
-                    company, combining engineering depth with business strategy to discover what it takes to build
-                    sustainable ventures. <custom-a href="./about-me.html" type="text" style="font-weight: 600;">Read
-                        more about my journey.</custom-a></custom-typography>
+                </h1>
+                <custom-typography type="p">This is my <strong>now</strong> page: what I'm focused on at this point
+                    in my life. From January 2027, my time goes to the companies I own a part of: <strong>O2L</strong>
+                    and <strong>Zeropact</strong>. <custom-a href="./about-me.html" type="text"
+                        style="font-weight: 600;">See how I got here.</custom-a></custom-typography>
                 <div id="intro-media">
-                    <custom-button icon="./assets/icons/google.svg" size="l" mode="light"
+                    <custom-button icon="mail" size="l" mode="light"
                         onclick="goTo('mailto:pinheiropgui@gmail.com', false)"></custom-button>
                     <custom-button icon="./assets/icons/linkedin.svg" size="l" mode="light"
                         onclick="goTo('https://www.linkedin.com/in/gppinheiro/')"></custom-button>
@@ -68,50 +80,70 @@
                         onclick="goTo('https://github.com/gppinheiro')"></custom-button>
                 </div>
             </div>
-            <img src="./assets/guilherme.jpeg" alt="guilherme-picture">
+            <img src="./assets/guilherme.jpeg" alt="Guilherme Pinheiro">
         </section>
 
-        <section id="ventures" class="cards-ventures">
-            <custom-typography type="title" weight="extra-bold">Current Ventures</custom-typography>
+        <section id="now" class="cards-ventures">
+            <custom-typography type="title" weight="extra-bold">Right Now</custom-typography>
+            <custom-typography type="label" class="now-updated">Last updated: December 2026</custom-typography>
 
-            <custom-experience mode="dark" title="Head of Architecture & Infra at Zeropact" date="Feb.2026 - Present"
-                logoUrl="./assets/icons/zeropact.png">
-                Spearheading the architectural expansion of an AI-powered sustainability platform into a multi-product
-                ecosystem, while driving full-stack DevOps execution to automate carbon footprinting and maximize
-                environmental impact.
-            </custom-experience>
+            <ol class="now-list">
+                <li>
+                    <custom-typography type="h3" weight="semi-bold">Going full-time on my
+                        companies</custom-typography>
+                    <custom-typography type="p">My last employed role ends in the first week of January 2027.
+                        From then on, all my work is on companies where I'm an owner.</custom-typography>
+                </li>
+                <li>
+                    <custom-typography type="h3" weight="semi-bold">Growing O2L</custom-typography>
+                    <custom-typography type="p">Taking O2L from its first public-sector, incubator and business
+                        customers to many more businesses that want their touchpoints to talk back.</custom-typography>
+                </li>
+                <li>
+                    <custom-typography type="h3" weight="semi-bold">Scaling Zeropact's
+                        platform</custom-typography>
+                    <custom-typography type="p">Turning an AI carbon-footprint product into a multi-product
+                        ecosystem, with the architecture and infrastructure to support it.</custom-typography>
+                </li>
+            </ol>
+        </section>
 
-            <custom-experience mode="dark" title="Co-Founder & CTO at O2L" date="Nov.2025 - Present"
+        <section id="companies" class="cards-ventures">
+            <custom-typography type="title" weight="extra-bold">Companies I'm Building</custom-typography>
+
+            <custom-experience mode="dark" title="Co-Founder & CTO at O2L (Object2Life)" date="Nov. 2025 - Present"
                 logoUrl="./assets/icons/o2l.svg">
-                Leading the technical strategy and development of AI-driven solutions. Transforming complex data into
-                actionable insights by briniging any object to life.
+                O2L turns QR codes, links and physical touchpoints into AI agents that answer customers, qualify leads
+                and work 24/7 in any language. It is used by public institutions, incubators and businesses across
+                the Azores, mainland Portugal and Spain, including the Angra do Heroísmo City Council and TERINOV.
+                I lead product and technology. <custom-a href="https://o2l.ai" type="text"
+                    style="font-weight: 600;">o2l.ai</custom-a>
             </custom-experience>
 
-            <custom-experience mode="dark" title="Full Stack Software Engineer at IVC Evidensia"
-                date="Nov. 2025 - Present" logoUrl="./assets/icons/ivc.svg">
-                Building next-generation Practice Management Systems for veterinary clinics in Canada and France.
-                Recently, I overhauled our team's DevOps infrastructure to slash deployment times
-                by 60% and cut annual costs in half, while delivering a new serverless medical engine that gives
-                veterinarians complete animal histories in under 30 seconds.
+            <custom-experience mode="dark" title="Head of Architecture & Infra at Zeropact" date="Feb. 2026 - Present"
+                logoUrl="./assets/icons/zeropact.png">
+                Shareholder. Leading the architectural expansion of an AI-powered sustainability platform into a
+                multi-product ecosystem, and running full-stack DevOps to automate carbon footprinting at scale.
             </custom-experience>
         </section>
 
-        <section id="past-ventures" class="cards-ventures">
-            <custom-typography type="title" weight="extra-bold">Past Ventures</custom-typography>
-
-            <custom-experience mode="dark" title="Business Advisor at Axtral" date="Nov.2025 - Apr.2026"
-                logoUrl="./assets/icons/axtral.png">
-                Provided strategic advisory for a new quantitative fund management platform, delivering a foundational
-                business and growth roadmap for the executive team during its critical early-stage development.
-            </custom-experience>
+        <section id="before" class="cards-ventures">
+            <custom-typography type="title" weight="extra-bold">Before This</custom-typography>
+            <custom-typography type="p" class="before-text">Engineer and team lead at Nmbrs (HR/Payroll SaaS, 1M+
+                users), full-stack engineer at IVC Evidensia, business analyst at LTPlabs and advisor at Axtral. Along
+                the way I founded and closed Post2Pod, and worked on Wattra. Executive Master in Business Innovation
+                (Porto Business School).</custom-typography>
+            <div class="before-actions">
+                <custom-button size="m" text="See Past Experience"
+                    onclick="goTo('./about-me.html', false)"></custom-button>
+            </div>
         </section>
 
         <section id="contact-me">
             <div id="contact-content">
-                <custom-typography type="title" weight="extra-bold">Have a project in
-                    mind?</custom-typography>
-                <custom-typography type="h2">Let's build something
-                    real together.</custom-typography>
+                <custom-typography type="title" weight="extra-bold">Want to build with me?</custom-typography>
+                <custom-typography type="h2">Investors, partners and early customers: I'd love to hear from
+                    you.</custom-typography>
                 <div id="contact-actions">
                     <custom-button size="l" text="Get In Touch" onclick="openContactPopup()"></custom-button>
                 </div>
@@ -131,19 +163,19 @@
             <div class="footer-right">
                 <div class="footer-column">
                     <custom-typography type="h4">Navigation</custom-typography>
-                    <custom-a href="./about-me.html">
+                    <custom-a href="#now">
                         <custom-typography type="h4">
-                            About Me
+                            Now
                         </custom-typography>
                     </custom-a>
-                    <custom-a href="#ventures">
+                    <custom-a href="#companies">
                         <custom-typography type="h4">
-                            Ventures
+                            Companies
                         </custom-typography>
                     </custom-a>
                     <custom-a href="./about-me.html#experience">
                         <custom-typography type="h4">
-                            Experience
+                            Past Experience
                         </custom-typography>
                     </custom-a>
                     <custom-a href="./about-me.html#case-studies">
@@ -165,8 +197,7 @@
                 <div class="footer-column">
                     <custom-typography type="h4">Social</custom-typography>
                     <div class="footer-column-icons">
-                        <custom-icon size="m" img="./assets/icons/google.svg"
-                            onclick="goTo('mailto:pinheiropgui@gmail.com', false)"></custom-icon>
+                        <custom-icon size="m" onclick="goTo('mailto:pinheiropgui@gmail.com', false)">mail</custom-icon>
                         <custom-icon size="m" img="./assets/icons/linkedin.svg"
                             onclick="goTo('https://www.linkedin.com/in/gppinheiro/')"></custom-icon>
                         <custom-icon size="m" img="./assets/icons/github.svg"
@@ -176,7 +207,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <custom-typography type="label">© 2024, Guilherme Pinheiro. All rights
+            <custom-typography type="label">© 2026, Guilherme Pinheiro. All rights
                 reserved.</custom-typography>
         </div>
     </footer>

@@ -14,6 +14,7 @@
     justify-content: center;
     flex-direction: column;
     animation: fadeIn 0.2s ease-out;
+    font-family: var(--font-family);
 }
 
 @keyframes fadeIn {

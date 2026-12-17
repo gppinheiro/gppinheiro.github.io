@@ -100,8 +100,6 @@
 
     .container .header .date {
         align-self: flex-start;
-        margin-left: 56px;
-        /* align with text, bypassing logo width (40+16) */
         color: var(--text-tertiary);
     }
 }

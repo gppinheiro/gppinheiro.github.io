@@ -120,12 +120,20 @@ const timelineData = [
     },
     {
         date: "Aug 2022",
-        title: "Joined Nmbrs",
-        description: "Started journey at Nmbrs as a Full Stack Software Engineer. Initially joined a client-side team, developing and maintaining features for microservices and monolithic architectures."
+        title: "Full Stack Software Engineer",
+        description: "Moved into a Full Stack Software Engineer role. Initially joined a client-side team, developing and maintaining features for microservices and monolithic architectures."
+    },
+    {
+        date: "Jul 2021",
+        title: "Joined Nmbrs as Software Tester Engineer",
+        description: "Started my journey at Nmbrs in QA. Built a WebApp using REST APIs and OAuth 2.0 for external system integrations, created automated testing frameworks with Selenium and SpecFlow in .NET, and ran API and performance tests with Postman and k6 on the Nmbrs REST API. This QA foundation shaped my later full-stack work."
     }
 ];
 
-class CustomNmbrsPopup extends HTMLElement {
+export class TimelinePopup extends HTMLElement {
+    static popupTitle = '';
+    static timelineData = [];
+
     constructor() {
         super();
         this.hide = this.hide.bind(this);
@@ -171,7 +179,7 @@ class CustomNmbrsPopup extends HTMLElement {
     }
 
     render() {
-        const timelineItems = timelineData.map((item, index) => {
+        const timelineItems = this.constructor.timelineData.map((item, index) => {
             let mediaContent = '';
 
             if (item.images && item.images.length > 0) {
@@ -199,7 +207,7 @@ class CustomNmbrsPopup extends HTMLElement {
             <link rel="stylesheet" href="./custom-elements/nmbrs-popup/nmbrs-popup.css">
             <div class="popup">
                 <div class="popup-header">
-                    <custom-typography type="h2" weight="extra-bold">Nmbrs Journey</custom-typography>
+                    <custom-typography type="h2" weight="extra-bold">${this.constructor.popupTitle}</custom-typography>
                     <custom-icon size="l" icon="close" id="close-icon">close</custom-icon>
                 </div>
                 
@@ -251,6 +259,11 @@ class CustomNmbrsPopup extends HTMLElement {
         this.style.display = 'none';
         document.body.style.overflow = '';
     }
+}
+
+class CustomNmbrsPopup extends TimelinePopup {
+    static popupTitle = 'Nmbrs Journey';
+    static timelineData = timelineData;
 }
 
 window.customElements.define('custom-nmbrs-popup', CustomNmbrsPopup);

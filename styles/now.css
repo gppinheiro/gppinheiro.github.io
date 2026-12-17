@@ -1,0 +1,69 @@
+#intro h1#intro-titles,
+#about-me h1#about-me-title {
+    margin: 0;
+    font: inherit;
+}
+
+#now .now-updated {
+    display: block;
+    text-align: center;
+    margin-top: -24px;
+    color: var(--text-tertiary, var(--text-secondary));
+}
+
+#now .now-list {
+    list-style: none;
+    counter-reset: now;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#now .now-list li {
+    counter-increment: now;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 24px 24px 72px;
+    border-radius: var(--radius-l);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-secondary);
+}
+
+#now .now-list li::before {
+    content: counter(now, decimal-leading-zero);
+    position: absolute;
+    left: 24px;
+    top: 24px;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-bold);
+    color: var(--text-secondary);
+}
+
+#now .now-list li custom-typography[type="h3"] {
+    color: var(--text-primary);
+}
+
+#before .before-text {
+    text-align: center;
+}
+
+#before .before-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+@media screen and (max-width: 768px) {
+    #now .now-list li {
+        padding: 20px 20px 20px 60px;
+    }
+
+    #now .now-list li::before {
+        left: 20px;
+        top: 20px;
+    }
+}

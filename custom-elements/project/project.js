@@ -39,7 +39,10 @@ export default class Project extends HTMLElement {
         const statusLabels = {
             'in-progress': 'In Progress',
             'on-hold': 'On Hold',
-            'done': 'Done'
+            'done': 'Done',
+            'closed': 'Closed',
+            'pilot': 'Pilot',
+            'replaced': 'Replaced by AI'
         };
 
         const label = statusLabels[this.status] || this.status;

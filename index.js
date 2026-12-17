@@ -17,14 +17,17 @@ window.openContactPopup = () => {
     }
 };
 
-window.openNmbrsPopup = () => {
-    const popup = document.querySelector('custom-nmbrs-popup');
+const openTimelinePopup = (tagName) => {
+    const popup = document.querySelector(tagName);
     if (popup && typeof popup.show === 'function') {
         popup.show();
     } else {
-        console.error('Nmbrs popup not found or not ready');
+        console.error(`${tagName} not found or not ready`);
     }
 };
+
+window.openNmbrsPopup = () => openTimelinePopup('custom-nmbrs-popup');
+window.openIvcPopup = () => openTimelinePopup('custom-ivc-popup');
 
 window.openChatPopup = () => {
     const popup = document.querySelector('custom-chat-popup');
